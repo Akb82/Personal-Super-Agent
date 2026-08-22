@@ -1,0 +1,226 @@
+date,title,topic,gmail_message_id,note_path
+2026-08-22,CAFAD: common acoustic features for adversarial audio detection,adversarial-ml;cybersecurity,1a02991263228028,journalclub/notes/2026-08-22.md
+2026-08-21,Cognitive Machine Learning for Operational Technology (OT) Security: A Kantian-Inspired Hybrid Framework for Industrial Anomaly Detection,cybersecurity;anomaly-detection,1a0246bf589d4c6e,journalclub/notes/2026-08-21.md
+2026-08-20,Protein contact network explorer: topological analysis of protein structures,bioinformatics;data-management,1a01f455412db404,journalclub/notes/2026-08-20.md
+2026-08-19,Zero Watermarking Using Convolutional Additive Self-Attention Vision Transformer and Discrete Wavelet Transform-Variance-Based Feature Descriptor for Medical Image Security in Mobile Healthcare Services,computer-vision;privacy,1a01a1f65e68c1ab,journalclub/notes/2026-08-19.md
+2026-08-18,Ultra-high bit density liquid-state colloidal memory,computing-hardware;materials-chemistry,1a014f8d0a4218a4,journalclub/notes/2026-08-18.md
+2026-08-17,DGTPNet: Enhancing point cloud completion with 3D Gaussian representations under simulated occlusion and fog,computer-vision;autonomous-driving,1a00fd2dafc27aaa,journalclub/notes/2026-08-17.md
+2026-08-16,Enhancing stratification for survival analyses across standardized data sources,clinical-health;machine-learning,1a00aabd6d1fee18,journalclub/notes/2026-08-16.md
+2026-08-15,Enhancing Atomic-Resolution in Electron Microscopy: A Deep Learning Denoiser Operating in the Frequency Domain,computer-vision;materials-chemistry,1a005858a2bb2791,journalclub/notes/2026-08-15.md
+2026-08-14,Economy of Touch : Task-Driven Information Selection in Electrical Impedance Tomography-based Tactile Robotic Sensing,robotics;machine-learning,1a00060665c3f855,journalclub/notes/2026-08-14.md
+2026-08-13,Robust seafloor reference point positioning for Underwater Acoustic Internet of Things via joint inversion of systematic errors and equivalent sound speed profile,wireless-iot;earth-climate-science,19ffb3a78b89c940,journalclub/notes/2026-08-13.md
+2026-08-12,Cross-layer contagion of prompt injections in multi-agent swarms: a multiplex microscopic markov chain approach,llm-agents;cybersecurity,19ff6147c540cbbc,journalclub/notes/2026-08-12.md
+2026-08-11,Beyond Belief Propagation: Cluster-Corrected Tensor Network Contraction with Exponential Convergence,physics-simulation;quantum,19ff0ee2c8a5a929,journalclub/notes/2026-08-11.md
+2026-08-10,Enhancing BNN storage and performance requirements via efficient quantization and variable encoding,deep-learning;edge-computing,19febc83bb7f6e35,journalclub/notes/2026-08-10.md
+2026-08-09,Whole body CT attenuation and volume charts from routine clinical scans via LLM report filtering,medical-imaging;nlp-llm,19fe6a0fac49cb03,journalclub/notes/2026-08-09.md
+2026-08-08,A Divide-and-Conquer Strategy for Hard-Label Extraction of Deep Neural Networks via Side-Channel Attacks,adversarial-ml;cybersecurity,19fe17b5b6849965,journalclub/notes/2026-08-08.md
+2026-08-07,Efficient ECG compression and reconstruction via deep compressive sensing and hardware-efficient models,clinical-health;edge-computing,19fdc5688afe3a2f,journalclub/notes/2026-08-07.md
+2026-08-06,Blind Content-Adaptive Multi-Image Steganography Using Canonical Sparse Multi-Transform Residual Maps and AES-GCM,cryptography;privacy,19fd73124b42a72d,journalclub/notes/2026-08-06.md
+2026-08-05,Entanglement Boosting: Low-Volume Logical Bell Pair Preparation for Distributed Fault-Tolerant Quantum Computation,quantum;physics-simulation,19fd20bafcf1472a,journalclub/notes/2026-08-05.md
+2026-08-04,Adversarial Erasing Enhanced Multiple Instance Learning (siMILe): Discriminative Identification of Oligomeric Protein Structures in Single Molecule Localization Microscopy,bioinformatics;computer-vision,19fcce46d1597cf2,journalclub/notes/2026-08-04.md
+2026-08-03,Synthesis of Nano-Biocomposite for Light-Weight Structural Applications,materials-chemistry;manufacturing-industry,19fc7bf0c471d2c9,journalclub/notes/2026-08-03.md
+2026-08-02,Revisiting training-free tabular models: A robustness and efficiency study,machine-learning;deep-learning,19fc297d7cd52de1,journalclub/notes/2026-08-02.md
+2026-08-01,Experimental validation of a neural-network-based method for fault detection in heat pump evaporators,energy-power-systems;anomaly-detection,19fbd7247596fbe7,journalclub/notes/2026-08-01.md
+2026-07-31,Analyses of Deep Reinforcement Learning and Conventional MPPT Control under Fast-Changing Irradiance,renewables;energy-power-systems,19fb84cd5996f3b2,journalclub/notes/2026-07-31.md
+2026-07-30,How safe are women? Constructing a cross-national index on the foundations of women's safety,governance-policy;machine-learning,19fb326b3e315c31,journalclub/notes/2026-07-30.md
+2026-07-29,Nonlinear system identification for model-based control of waked wind turbines,renewables;physics-simulation,19fae028b8616215,journalclub/notes/2026-07-29.md
+2026-07-28,A case study on the performance metrics of integrated photonic computing,computing-hardware;cloud-hpc,19fa8dc3ad5fdac7,journalclub/notes/2026-07-28.md
+2026-07-27,Distinguishing Intrinsic Descriptors of Grain Boundary Segregation Between Metallic and Non-Metallic Solutes in BCC Fe via Machine Learning,materials-chemistry;machine-learning,19fa3b60a8978d2f,journalclub/notes/2026-07-27.md
+2026-07-26,CRR-Net: a correlation reconstruction and refinement network for deformable medical image registration,medical-imaging;deep-learning,19f9e8f8775f54c5,journalclub/notes/2026-07-26.md
+2026-07-25,Predicting crack evolution for small- and medium-span beam bridges using XGBoost-SHAP model,civil-infrastructure;machine-learning,19f99697e744f544,journalclub/notes/2026-07-25.md
+2026-07-24,Generative AI for the reconstruction of visual stimuli from functional magnetic resonance imaging (fMRI) signals,generative-models;medical-imaging,19f9443aee0c5efe,journalclub/notes/2026-07-24.md
+2026-07-23,MatterMind: A User-Friendly Material Design Platform Assisted by Large Language Model,llm-agents;materials-chemistry,19f8f1df5aa215bc,journalclub/notes/2026-07-23.md
+2026-07-22,PromptShield: Protecting User Privacy in AI Chatbots,privacy;nlp-llm,19f89f7ae910883a,journalclub/notes/2026-07-22.md
+2026-07-21,Neural delay differential equations: learning non-Markovian closures for partially known dynamical systems,physics-simulation;time-series,19f84d1311465fd9,journalclub/notes/2026-07-21.md
+2026-07-20,Correcting dry/wet classification bias in precipitation downscaling via generative adversarial networks,climate-weather;generative-models,19f7fab5617ed6d3,journalclub/notes/2026-07-20.md
+2026-07-19,AI Risk Bonds: a market-based mechanism for governing liability,governance-policy;finance-economics,19f7a84bfe12b6fb,journalclub/notes/2026-07-19.md
+2026-07-18,Precipitation nowcasting of satellite data using physically aligned neural networks,climate-weather;deep-learning,19f755eb1780be64,journalclub/notes/2026-07-18.md
+2026-07-17,"Continuous SUN (stable, unique, and novel) metric for generative modeling of inorganic crystals",materials-chemistry;generative-models,19f7038cb93bcf97,journalclub/notes/2026-07-17.md
+2026-07-16,Convolutional neural network-driven preconditioners for conjugate gradients,physics-simulation;deep-learning,19f6b13665ba0e5f,journalclub/notes/2026-07-16.md
+2026-07-15,Human-machine teaming for leisure motorboat layout design,hci-human-factors;manufacturing-industry,19f65ec12825d9fc,journalclub/notes/2026-07-15.md
+2026-07-14,Improved meet-in-the-middle collision attack on round-reduced Xoodyak,cryptography;cybersecurity,19f60c64af958df8,journalclub/notes/2026-07-14.md
+2026-07-13,Revolutionizing electricity theft detection: enhanced accuracy through NILM and multi-source data fusion,energy-power-systems;anomaly-detection,19f5b9fd4a6f6103,journalclub/notes/2026-07-13.md
+2026-07-12,HuntGPT: Integrating Machine Learning-Based Anomaly Detection and Explainable AI with Large Language Models,cybersecurity;llm-agents,19f567854db4e2df,journalclub/notes/2026-07-12.md
+2026-07-11,Semantic Embeddings of Chemical Elements for Enhanced Materials Inference and Discovery,materials-chemistry;machine-learning,19f51526fa7a61e2,journalclub/notes/2026-07-11.md
+2026-07-10,The ballad of LLM agents: philosophical reasoning for chemistry,llm-agents;materials-chemistry,19f4c2c9b422df27,journalclub/notes/2026-07-10.md
+2026-07-09,A modular framework for integrating gender-specific requirements into product development,manufacturing-industry;hci-human-factors,19f470750e720d2f,journalclub/notes/2026-07-09.md
+2026-07-08,Leveraging a Passive MRAM Crossbar for Hardware-in-the-Loop and Continual learning,computing-hardware;deep-learning,19f41e0f67f421c2,journalclub/notes/2026-07-08.md
+2026-07-07,Foundation model for screening severe mitral regurgitation and severe aortic stenosis from coronary angiograms,medical-imaging;clinical-health,19f3cbb2632e3b2c,journalclub/notes/2026-07-07.md
+2026-07-06,Credit card fraud classification using applied machine learning - a comparative study of 24 machine learning algorithms,finance-economics;machine-learning,19f37957f9693b39,journalclub/notes/2026-07-06.md
+2026-07-05,LEPA: Low-Overhead and Efficient Privacy-Preserving Authentication Scheme in VANETs,wireless-iot;privacy,19f326e460ecedbf,journalclub/notes/2026-07-05.md
+2026-07-04,DeepSeek-Lattice-KG: A Compact Language Model With Knowledge Graph Augmentation for Lattice Structure Design,nlp-llm;manufacturing-industry,19f2d488cb2fc3dd,journalclub/notes/2026-07-04.md
+2026-07-03,Data-driven discovery of meteotsunami patterns from sparse observations,earth-climate-science;machine-learning,19f2822d02f25167,journalclub/notes/2026-07-03.md
+2026-07-02,Looking around: comparing eye-tracking metrics among designers with and without ADHD during convergent and divergent thinking tasks,hci-human-factors;clinical-health,19f22fc9bb647998,journalclub/notes/2026-07-02.md
+2026-07-01,An automated analytics approach for diabetic retinopathy detection with ensemble deep learning models in healthcare,medical-imaging;deep-learning,19f1dd7555c78c5c,journalclub/notes/2026-07-01.md
+2026-06-30,Bayesian deep learning for uncertainty aware medical image segmentation correction and feature engineering: Applications to OCT imaging,medical-imaging;machine-learning,19f18b1177db8c09,journalclub/notes/2026-06-30.md
+2026-06-29,Towards an MLOps infrastructure for Elastic Pattern experimentation,software-engineering;data-management,19f138b2c4bb685e,journalclub/notes/2026-06-29.md
+2026-06-28,Detecting Uncoded Self-Harm in Veterans' Electronic Health Records Using Positive and Unlabeled Learning: Retrospective Cohort Study,clinical-health;machine-learning,19f0e68539071c48,journalclub/notes/2026-06-28.md
+2026-06-27,Mitigating data incompleteness in additive manufacturing using imputation techniques,manufacturing-industry;machine-learning,19f094140057a651,journalclub/notes/2026-06-27.md
+2026-06-26,A hierarchical Bayesian approach for predictive analytics of depression severity in medical students,clinical-health;machine-learning,19f041ccdf8974ee,journalclub/notes/2026-06-26.md
+2026-06-25,Practical guidelines for multiple instance learning in computational pathology: how embedding choice impacts overall survival prediction,medical-imaging;machine-learning,19efef71e782c140,journalclub/notes/2026-06-25.md
+2026-06-24,Transfer learning for T-cell response prediction,bioinformatics;machine-learning,19ef9d11eacb8a91,journalclub/notes/2026-06-24.md
+2026-06-23,ELY-SLAM: An efficient SLAM algorithm with lightweight YOLO-based collaborative perception,robotics;computer-vision,19ef4aaf0d90858b,journalclub/notes/2026-06-23.md
+2026-06-22,No cancer left behind: a testbed and demonstration of concept for photoacoustic tumor bed inspection,medical-imaging;clinical-health,19eef8385cbf2a56,journalclub/notes/2026-06-22.md
+2026-06-21,Visual navigation method for intelligent flight of highway inspection unmanned aerial vehicle,uav-drones;civil-infrastructure,19eea5a8d7e499f0,journalclub/notes/2026-06-21.md
+2026-06-20,Reference-free k-mer based dissimilarity measures for metagenomes comparison,bioinformatics;machine-learning,19ee5344c796a6bc,journalclub/notes/2026-06-20.md
+2026-06-19,A relaxation approach to layerwise determination of learning rates in deep neural networks,deep-learning;machine-learning,19ee00fd7a8d55e6,journalclub/notes/2026-06-19.md
+2026-06-18,DFL-RUL: Decentralized Federated Learning for Battery Remaining Useful Life Estimation on Heterogeneous Edge-to-cloud,federated-learning;edge-computing,19edae9c0c2aa0cc,journalclub/notes/2026-06-18.md
+2026-06-17,Predicting fishing vs. not-fishing in small-scale fisheries: A sample vessel tracking dataset and a reproducible machine learning approach,time-series;machine-learning,19ed5c3d15b58561,journalclub/notes/2026-06-17.md
+2026-06-16,A Scene-Adaptive Super-Resolution Framework for Video Compression,computer-vision;networking,19ed09d94f333d3b,journalclub/notes/2026-06-16.md
+2026-06-15,Scalable Platform Enabling Reservoir Computing With Nanoporous Oxide Memristors for Image Recognition and Time Series Prediction,computing-hardware;time-series,19ecb76fcc98055e,journalclub/notes/2026-06-15.md
+2026-06-14,Concept drift detection in district heating: A characterization framework and detector-centric benchmark,energy-power-systems;anomaly-detection,19ec6507b37d587d,journalclub/notes/2026-06-14.md
+2026-06-13,An automatic detection model for spread through air spaces in postoperative pathological sections based on deep learning in NSCLC,medical-imaging;deep-learning,19ec12ac8f9bca0f,journalclub/notes/2026-06-13.md
+2026-06-12,A Flexible and Energy-Efficient Compute-in-Memory Accelerator for Kolmogorov-Arnold Networks,computing-hardware;deep-learning,19ebc06787ec62b4,journalclub/notes/2026-06-12.md
+2026-06-11,Optical Flow Enables Hand Tracking With EyeGlove Low-Cost Cameras in Confined Environments,computer-vision;hci-human-factors,19eb6e23e68d34d9,journalclub/notes/2026-06-11.md
+2026-06-10,Terrestrial Cyborg Insects for Real-Life Applications,robotics;bioinformatics,19eb1ba42a9419da,journalclub/notes/2026-06-10.md
+2026-06-09,Characterizing wind-dependent low-frequency ambient sound with ocean observatories initiative hydrophones,earth-climate-science;time-series,19eac93a06e805e5,journalclub/notes/2026-06-09.md
+2026-06-08,"Carbon-aware scheduling and distributionally robust optimization for cloud systems: forecasting, battery storage, and adaptive ambiguity refinement",cloud-hpc;energy-power-systems,19ea76d5c590ae5f,journalclub/notes/2026-06-08.md
+2026-06-07,Alert System for Non-Responsive State of an Elderly Person,clinical-health;computer-vision,19ea245232906397,journalclub/notes/2026-06-07.md
+2026-06-06,A Formation Inversion Algorithm Based on Collaborative Fuzzy Gradient Neural Dynamics for Natural Gamma Logging While Drilling,earth-climate-science;machine-learning,19e9d1f38d7a524b,journalclub/notes/2026-06-06.md
+2026-06-05,Analogical reasoning with large language models: a co-creative framework and benchmarking of LLMs in design ideation,llm-agents;hci-human-factors,19e97fa6928a9b20,journalclub/notes/2026-06-05.md
+2026-06-04,A machine learning approach using autoencoders to perform quality control on meteorological data,climate-weather;anomaly-detection,19e92d4167f818de,journalclub/notes/2026-06-04.md
+2026-06-03,Deep learning framework for enhanced neutrino reconstruction of single-line events in the ANTARES telescope,physics-simulation;deep-learning,19e8dae90bc79d18,journalclub/notes/2026-06-03.md
+2026-06-02,Principal component analysis and K-means clustering of fuel-air mixing in gas turbine combustors,manufacturing-industry;machine-learning,19e8888114d713a4,journalclub/notes/2026-06-02.md
+2026-06-01,Leveraging scale separation and stochastic closure for data-driven prediction of chaotic dynamics,physics-simulation;time-series,19e83626f12b521f,journalclub/notes/2026-06-01.md
+2026-05-31,Comparison of Three Optimization Algorithms for Designing a Robust Power System With an Advanced Heffron-Phillips Model,energy-power-systems;machine-learning,19e7e39e73b0fb39,journalclub/notes/2026-05-31.md
+2026-05-30,A Temporally Disentangled Contrastive Diffusion Model for Spatiotemporal Imputation,generative-models;time-series,19e7914186c3bc71,journalclub/notes/2026-05-30.md
+2026-05-29,TricP: A Novel Approach for Human Activity Recognition Using Tricky Predator Optimization Based on Inception and LSTM,time-series;deep-learning,19e73ef446d14964,journalclub/notes/2026-05-29.md
+2026-05-28,AI-driven dynamic electronic road pricing to reduce air pollution and traffic congestion,transportation-traffic;governance-policy,19e6ec94567a6887,journalclub/notes/2026-05-28.md
+2026-05-27,A Fuzzy-IoT Irrigation Framework with LoRa-Based Connectivity for Climate Resilient Agriculture in Semi-Arid Regions,agriculture;wireless-iot,19e69a35cadaaefb,journalclub/notes/2026-05-27.md
+2026-05-26,Multi-Scale Spatio-Temporal Transformer Network for Intelligent Healthcare and Transportation Systems: A Generative AI Approach,transportation-traffic;clinical-health,19e647d210c49378,journalclub/notes/2026-05-26.md
+2026-05-25,sFWI: physics-informed score-based generative modeling for robust full waveform inversion,earth-climate-science;generative-models,19e5f561da8beea3,journalclub/notes/2026-05-25.md
+2026-05-24,Self-adaptive weighting and sampling for physics-informed neural networks,physics-simulation;deep-learning,19e5a2e69dbf1054,journalclub/notes/2026-05-24.md
+2026-05-23,Dynamic Facial Expression Recognition of Learners via Adaptive Global Attention and Differential Temporal Transformer,computer-vision;hci-human-factors,19e5508b1d69d18c,journalclub/notes/2026-05-23.md
+2026-05-22,Reading between the green lines: A framework for scalable greenwashing detection,nlp-llm;finance-economics,19e4fe465d87d09f,journalclub/notes/2026-05-22.md
+2026-05-21,TopoMAS: Large Language Model Driven Topological Materials Multi-Agent System,llm-agents;materials-chemistry,19e4abf95e0e9d28,journalclub/notes/2026-05-21.md
+2026-05-20,Designing High-Entropy Alloys With Low Stacking Fault Energy Through Interpretable Machine Learning,materials-chemistry;machine-learning,19e4597596ec1a17,journalclub/notes/2026-05-20.md
+2026-05-19,On the Effect of the Time Step in Discrete-Time Framework Analysis,physics-simulation;energy-power-systems,19e40716dc1018d6,journalclub/notes/2026-05-19.md
+2026-05-18,Disambiguating Software Property Descriptions: A Solution Proposal and Evaluation,software-engineering;data-management,19e3b4b89653bd6d,journalclub/notes/2026-05-18.md
+2026-05-17,Fast-Locking Frequency-Hopping PLL Using Dual-Edge Low-Duty-Cycle PFD With Cycle Slip Suppression,computing-hardware;wireless-iot,19e3622c7016714f,journalclub/notes/2026-05-17.md
+2026-05-16,Vision-Based Measurement of Breathing Deformation in Wind Turbine Blade Fatigue Test,renewables;computer-vision,19e30fd4dffd280f,journalclub/notes/2026-05-16.md
+2026-05-15,Statistical fault analysis of Ascon: multiple distinguishers and impossible-state exploitation,cryptography;cybersecurity,19e2bd89dbe3a843,journalclub/notes/2026-05-15.md
+2026-05-14,Query-Adaptive Hybrid Search,information-retrieval;nlp-llm,19e26b27af6828b6,journalclub/notes/2026-05-14.md
+2026-05-13,Industrial chain risk monitoring with explainable dynamic knowledge graph learning,finance-economics;data-management,19e218c90e7c3428,journalclub/notes/2026-05-13.md
+2026-05-12,TAM: ternary agreement model. A novel approach to lead-lag analysis in cryptocurrency markets,finance-economics;time-series,19e1c65df3aac71a,journalclub/notes/2026-05-12.md
+2026-05-11,VogFashion: an AI-driven intelligent system for fashion design,generative-models;hci-human-factors,19e173fd7e91a6e7,journalclub/notes/2026-05-11.md
+2026-05-10,PWD-MFS: a lightweight multispectral fusion network for detection of pine wilt disease with UAV imagery,agriculture;uav-drones,19e1217cb2461ecc,journalclub/notes/2026-05-10.md
+2026-05-09,The attribution crisis in LLM search results: Estimating ecosystem exploitation,nlp-llm;governance-policy,19e0cf2650b3a9ad,journalclub/notes/2026-05-09.md
+2026-05-08,Overcoming labelled data scarcity for defect classification in scanning tunnelling microscopy,materials-chemistry;computer-vision,19e07ccdd0dc0913,journalclub/notes/2026-05-08.md
+2026-05-07,KALEFormer a transformer based model integrating KMeans clustering and LDA for market basket analysis,information-retrieval;machine-learning,19e02a68013437d8,journalclub/notes/2026-05-07.md
+2026-05-06,Utilizing Video Deepfakes for Paper Voting Privacy Defense,privacy;generative-models,19dfd80b71a821da,journalclub/notes/2026-05-06.md
+2026-05-05,Group-Based Recommendation System Using Bi-Stage Adaptive Deep Learning Model,information-retrieval;deep-learning,19df85c96feca76c,journalclub/notes/2026-05-05.md
+2026-05-04,A real-time adaptive traffic light control algorithm at urban intersections for smart cities,transportation-traffic;machine-learning,19df335fe80680d9,journalclub/notes/2026-05-04.md
+2026-05-03,Interactive Sports Auxiliary Training Architecture Based on Computer Contact Point Constraints,computer-vision;hci-human-factors,19dee0c0e58ad559,journalclub/notes/2026-05-03.md
+2026-05-02,"A synergistic engine paradigm for real-time, context-aware decision-making: integrating declarative processes and event streams",software-engineering;data-management,19de9068dc20679a,journalclub/notes/2026-05-02.md
+2026-05-01,Detecting Phishing Emails Using GloVe Word Embeddings and Ensemble Machine Learning Model,cybersecurity;nlp-llm,19de3c0be9ffe667,journalclub/notes/2026-05-01.md
+2026-04-30,Latent Twins,physics-simulation;deep-learning,19dde9b6bda99f00,journalclub/notes/2026-04-30.md
+2026-04-29,CAD score: context-aware semantic diversity for scalable creativity evaluation of LLMs,nlp-llm;machine-learning,19dd97524bed3b65,journalclub/notes/2026-04-29.md
+2026-04-28,Generative AI for seismic data enhancement: a novel workflow using stable diffusion models,earth-climate-science;generative-models,19dd44ef97334db7,journalclub/notes/2026-04-28.md
+2026-04-27,Semi-autonomous exploration of martian and lunar analogues with a legged robot using a Raman-equipped robotic arm and microscopic imager,robotics;materials-chemistry,19dcf287f185ee84,journalclub/notes/2026-04-27.md
+2026-04-26,Opinion Maximization Based on Fairness in Social Networks,governance-policy;machine-learning,19dca0048c6fea52,journalclub/notes/2026-04-26.md
+2026-04-25,Reinforcement Learning-Driven Enterprise Financial Management and Spatiotemporal Convolution Optimization Model,finance-economics;machine-learning,19dc4dac6eb3eba7,journalclub/notes/2026-04-25.md
+2026-04-24,Drop-in density-aware partitioning for tree-based anomaly detection,anomaly-detection;machine-learning,19dbfb64c3848ae4,journalclub/notes/2026-04-24.md
+2026-04-23,Predictability of precipitation extremes in the Western United States and the U.S. Gulf Coast using AI weather models,climate-weather;deep-learning,19dba90814952e74,journalclub/notes/2026-04-23.md
+2026-04-22,Adjusting B-Tree for Better Usability: Nodes as Files Instead of Disk Blocks,data-management;software-engineering,19db569dccdfcdc0,journalclub/notes/2026-04-22.md
+2026-04-21,Grey Wolf Optimization and Deep Belief Networks for Data-Efficient Forecasting in Smart Renewable Energy Systems,renewables;time-series,19db04395087a44c,journalclub/notes/2026-04-21.md
+2026-04-20,OLR-WAA: Adaptive and Drift-Resilient Online Regression with Dynamic Weighted Averaging,time-series;machine-learning,19dab1dcf34fa237,journalclub/notes/2026-04-20.md
+2026-04-19,Dynamic Sub-Sequence Warping: A Representation-Based Similarity Measure for Long Time Series,time-series;machine-learning,19da5f4eb92592c3,journalclub/notes/2026-04-19.md
+2026-04-18,Efficient multi-robot exploration of unknown environments using inverted ant colony optimization and reinforcement learning,robotics;machine-learning,19da0cfc173b38e8,journalclub/notes/2026-04-18.md
+2026-04-17,A lightweight approach to software fault localization using static features of statements in cloud computing environments,software-engineering;cloud-hpc,19d9bab63461ae2a,journalclub/notes/2026-04-17.md
+2026-04-16,A scalable and cost-effective forest fire detection approach using deep transfer learning on a raspberry Pi cluster,edge-computing;computer-vision,19d968419645f9b3,journalclub/notes/2026-04-16.md
+2026-04-15,AutoCrack: Deep Transformer With Pyramid Pooling for Autonomous Pavement Crack Identification,civil-infrastructure;computer-vision,19d915e05b562333,journalclub/notes/2026-04-15.md
+2026-04-14,Analysis of Policy Based Routing (PBR) and Failover in Dual-WAN Networks,networking;cybersecurity,19d8c37390f11bf2,journalclub/notes/2026-04-14.md
+2026-04-13,A Graph RAG Approach to Enhance Explainability in Dataset Discovery,information-retrieval;nlp-llm,19d871092373f14b,journalclub/notes/2026-04-13.md
+2026-04-12,Lowering barriers to federated learning: collaboration management and provenance,federated-learning;data-management,19d81e887ad91e9a,journalclub/notes/2026-04-12.md
+2026-04-11,An Object Detection Algorithm Based on Deep Learning and Salient Feature Fusion for Roadside Surveillance Camera,surveillance-video;computer-vision,19d7cc30dcf3ad5e,journalclub/notes/2026-04-11.md
+2026-04-10,Boosting ensembles and deep vision networks optimized by forensic-based investigation algorithm for financial distress prediction in construction firms,finance-economics;machine-learning,19d779e6db1b1cfa,journalclub/notes/2026-04-10.md
+2026-04-09,Brain-RetinaNet: Detection of Brain Tumour Using an Improved RetinaNet in Magnetic Resonance Imaging,medical-imaging;deep-learning,19d7278195946966,journalclub/notes/2026-04-09.md
+2026-04-08,Shared Autoencoder-Based Unified Intrusion Detection Across Heterogeneous Datasets for Binary and Multi-Class Classification Using a Hybrid CNN-DNN Model,cybersecurity;anomaly-detection,19d6d528c341cbb7,journalclub/notes/2026-04-08.md
+2026-04-07,Li-Fi Range Challenge: Improvement and Optimization,networking;wireless-iot,19d682a9ed11f4bd,journalclub/notes/2026-04-07.md
+2026-04-06,An enhanced diabetic retinopathy blindness detection using deep learning and image preprocessing techniques,medical-imaging;deep-learning,19d630515d3edc80,journalclub/notes/2026-04-06.md
+2026-04-05,Novel Loss Functions for Improved Data Visualization in t-SNE,machine-learning;data-management,19d5ddcc35a08f19,journalclub/notes/2026-04-05.md
+2026-04-04,Smart Airport Radar: Multimodal AI Classification of Aerial Threats with Communication Link Performance Evaluation,surveillance-video;networking,19d58b735d6bac13,journalclub/notes/2026-04-04.md
+2026-04-03,Breast cancer detection using BCDNet convolutional neural network,medical-imaging;deep-learning,19d53920169b1581,journalclub/notes/2026-04-03.md
+2026-04-02,Strong CWoLa: binary classification without background simulation,machine-learning;physics-simulation,19d4e6c79a873c80,journalclub/notes/2026-04-02.md
+2026-04-01,Design and Simulation of an HDR CMOS Image Sensor Employing Programmable Linear-Logarithmic Counter With Nonlinear Response Pixel,computing-hardware;computer-vision,19d4946d44298936,journalclub/notes/2026-04-01.md
+2026-03-31,A Novel Multicriteria Decision-Making Approach Incorporating Pythagorean Hesitant Fuzzy Sets for Endangered Species Habitat Selection,machine-learning;governance-policy,19d4422516b9cf66,journalclub/notes/2026-03-31.md
+2026-03-30,YOLIC labeling: A semi-automated image annotation tool with segment anything model for cell-wise labeling,computer-vision;data-management,19d3ef989a2379d9,journalclub/notes/2026-03-30.md
+2026-03-29,Introducing LEAF: LLM Edge Assessment Framework for Generative AI on the Edge,edge-computing;nlp-llm,19d39d1320e54272,journalclub/notes/2026-03-29.md
+2026-03-28,An Evolutionary Game Theory and Reinforcement Learning-Based Security Protocol for Intermittently Connected Wireless Networks,wireless-iot;cybersecurity,19d34aba7b8150de,journalclub/notes/2026-03-28.md
+2026-03-27,Novel transformer models for wheat disease classification with explainable insights,agriculture;computer-vision,19d2f86ab3029ddf,journalclub/notes/2026-03-27.md
+2026-03-26,Quantifying football player value: a novel combined rating and ML ensemble approach for predicting top players,machine-learning;finance-economics,19d2a81b575eaf8f,journalclub/notes/2026-03-26.md
+2026-03-25,Modeling the Presence of Humanoid Robots in Indoor Propagation Channels,wireless-iot;robotics,19d255b95b40d594,journalclub/notes/2026-03-25.md
+2026-03-24,FPGA Realization of a Novel Hyperchaos Augmented Image Encryption Algorithm,cryptography;computing-hardware,19d20357885a7400,journalclub/notes/2026-03-24.md
+2026-03-23,The OptoPACE Bioreactor: An Accessible Turbidostat System with Phage-Assisted Continuous Evolution Capability and Optogenetic Controls,bioinformatics;manufacturing-industry,19d1b0f90c4bfd51,journalclub/notes/2026-03-23.md
+2026-03-22,Explainable Machine Learning Framework for Distributed Denial-of-Service (DDoS) Attack Detection using Comparative Evaluation and SHAP Analysis,cybersecurity;networking,19d15e5c8411e2aa,journalclub/notes/2026-03-22.md
+2026-03-21,Deep Learning for Campus Pedestrian Volume Prediction: A Two-Stage Approach to Enhancing Information Security,transportation-traffic;deep-learning,19d10c0ca137361d,journalclub/notes/2026-03-21.md
+2026-03-20,Implementation of Semantic Similarity for Book Search in Digital Library,information-retrieval;nlp-llm,19d0baeb5aa006ee,journalclub/notes/2026-03-20.md
+2026-03-19,Dynamic Neural-Model-Based Predictive Control for Autonomous Wheel-Legged Robot System,robotics;deep-learning,19d06b0e93343578,journalclub/notes/2026-03-19.md
+2026-03-18,A Fusion of Recommendation Techniques to Deliver Personalized Tourism Experience,information-retrieval;machine-learning,19d018700df38cc6,journalclub/notes/2026-03-18.md
+2026-03-17,Beyond scaling curves: internal dynamics of neural networks through the NTK lens,deep-learning;machine-learning,19cfc2950ec03d79,journalclub/notes/2026-03-17.md
+2026-03-16,Tiny Machine Learning (TinyML): Research trends and future application opportunities,edge-computing;deep-learning,19cf7038bf4d5215,journalclub/notes/2026-03-16.md
+2026-03-15,Towards Adaptive Adverse Weather Removal via Semantic and Low-Level Visual Perceptual Priors,computer-vision;autonomous-driving,19cf1d937b7d583c,journalclub/notes/2026-03-15.md
+2026-03-14,Adaptive Kernel Probability Model (AKPM) for Interpretable and Reliable Diabetes Prediction using Clinical Diagnostic Data,clinical-health;machine-learning,19cecb3cec595416,journalclub/notes/2026-03-14.md
+2026-03-13,Supporting design for additive manufacturing: insights from product development practices in the aerospace industry,manufacturing-industry;hci-human-factors,19ce78fae340ee17,journalclub/notes/2026-03-13.md
+2026-03-12,Improving targeted password guessing attacks by using personally identifiable information and old password,cybersecurity;privacy,19ce268f98fa51e9,journalclub/notes/2026-03-12.md
+2026-03-11,Enhancing Requirements via Structured Formalization and Process-State Consistency Validation: An LLM-Assisted Test-Driven Framework,software-engineering;llm-agents,19cdd429adbc2aad,journalclub/notes/2026-03-11.md
+2026-03-10,Toward empowering AI governance with redress mechanisms,ai-governance;governance-policy,19cd81bc29c9532a,journalclub/notes/2026-03-10.md
+2026-03-09,Evaluating Sustainable Business Model Innovations Under ESG by Signed Distance Based Intuitionistic Fuzzy MCDM Method,finance-economics;governance-policy,19cd2f5f7ebf4f0a,journalclub/notes/2026-03-09.md
+2026-03-08,Explainable physics-based constraints on reinforcement learning for accelerator optimization,physics-simulation;machine-learning,19ccde57d8274528,journalclub/notes/2026-03-08.md
+2026-03-07,ESCAPE: an efficient and safe distributed UAV swarm exploration framework with collision avoidance perception,uav-drones;robotics,19cc8de91d71cd2d,journalclub/notes/2026-03-07.md
+2026-03-06,Enhancing design concept diversity: multi-persona prompting strategies for large language models,llm-agents;hci-human-factors,19cc3ba6daa517e4,journalclub/notes/2026-03-06.md
+2026-03-05,High-throughput defect detection and coverage quantification of graphene grids via a dual-stage deep learning framework,computer-vision;materials-chemistry,19cbe943fde42009,journalclub/notes/2026-03-05.md
+2026-03-04,Shared Yet Owned: The Dual Path of Data Ownership in Agriculture: A Systematic Review,agriculture;governance-policy,19cb96e1eb5cf151,journalclub/notes/2026-03-04.md
+2026-03-03,LLM-based cost-aware task scheduling for cloud computing systems,cloud-hpc;llm-agents,19cb4475fc716f28,journalclub/notes/2026-03-03.md
+2026-03-02,"Multi-rate real-time simulation: Techniques, models, frameworks, and challenges",physics-simulation;software-engineering,19caf20d41824260,journalclub/notes/2026-03-02.md
+2026-03-01,Association rule mining for aircraft assembly process information based on fine-tuned LLM,manufacturing-industry;nlp-llm,19ca9f87605c64f1,journalclub/notes/2026-03-01.md
+2026-02-28,The Fair Game: Auditing & debiasing AI algorithms over time,ai-governance;machine-learning,19ca4d1b426f3cde,journalclub/notes/2026-02-28.md
+2026-02-27,Heterogeneous federated learning for imbalanced phishing email detection,federated-learning;cybersecurity,19c9fadd30960184,journalclub/notes/2026-02-27.md
+2026-02-26,Establishing and evaluating approaches for mixed media hybrid prototyping using Lego and additive manufacturing,manufacturing-industry;hci-human-factors,19c9a87bc5a56538,journalclub/notes/2026-02-26.md
+2026-02-25,Enhancing taxpayer registration with inter-institutional data sharing-evidence from Uganda,governance-policy;data-management,19c9561293fad46c,journalclub/notes/2026-02-25.md
+2026-02-24,Encoding molecular structures in quantum machine learning,quantum;materials-chemistry,19c9039bd3c5d104,journalclub/notes/2026-02-24.md
+2026-02-23,"A Two-Phase Genetic Algorithm Approach for Sleep Scheduling, Routing, and Clustering in Heterogeneous Wireless Sensor Networks",wireless-iot;machine-learning,19c8b1301fd9762f,journalclub/notes/2026-02-23.md
+2026-02-22,Hybrid CNN-LSTM Anomaly Detection in IoT Traffic Using the Hurst Self-Similarity Parameter Under Gaussian Noise,anomaly-detection;wireless-iot,19c85eb256077124,journalclub/notes/2026-02-22.md
+2026-02-21,Rate-adaptive RDMA congestion control for AI clusters,networking;cloud-hpc,19c80c68a8efc86d,journalclub/notes/2026-02-21.md
+2026-02-20,"Securing the EV Charging Ecosystem: Protocol-Level Vulnerabilities, Defenses, and a Research Roadmap",cybersecurity;energy-power-systems,19c7ba2662b76a6e,journalclub/notes/2026-02-20.md
+2026-02-19,VEGAN: CCTV video quality enhancement with GAN-based foreground separation and super-resolution,surveillance-video;generative-models,19c767ba48083959,journalclub/notes/2026-02-19.md
+2026-02-18,Evaluating Fault Dynamics and Transient Responses in Extra-High-Voltage Transmission Networks,energy-power-systems;physics-simulation,19c715577b9a2000,journalclub/notes/2026-02-18.md
+2026-02-17,An adversarial variational graph autoencoder with contrastive learning for robust anomaly detection in large scale attributed networks,anomaly-detection;deep-learning,19c6c30bcb6e68fd,journalclub/notes/2026-02-17.md
+2026-02-16,Making global sensitivity analysis feasible using neural network surrogates,physics-simulation;machine-learning,19c670968ddc9708,journalclub/notes/2026-02-16.md
+2026-02-15,Domain anchorage in LLMs: Lexicon profiling and unintended information leakage,privacy;nlp-llm,19c61dfedabf0949,journalclub/notes/2026-02-15.md
+2026-02-14,Agentic artificial intelligence is the future of cancer detection and diagnosis,llm-agents;clinical-health,19c5cbab5be1cfb3,journalclub/notes/2026-02-14.md
+2026-02-13,Optimal trajectory generation method for robots for rapid handling of diversified products,robotics;manufacturing-industry,19c5798238c9a707,journalclub/notes/2026-02-13.md
+2026-02-12,XGA-E: an explainability-enhanced graph neural network for network traffic anomaly detection,anomaly-detection;networking,19c52712452be6df,journalclub/notes/2026-02-12.md
+2026-02-11,N-Gram and RNN-LM Language Model Integration for End-to-End Amazigh Speech Recognition,nlp-llm;deep-learning,19c4d4b627e4812f,journalclub/notes/2026-02-11.md
+2026-02-10,Design of ANN-Optimized Second Order Sliding Mode Control of Switched Reluctance Motor for Aircraft Actuators,manufacturing-industry;machine-learning,19c4824bd9534fdf,journalclub/notes/2026-02-10.md
+2026-02-09,FPGA-Accelerated ESN with Chaos Training for Financial Time Series Prediction,finance-economics;computing-hardware,19c42fe673530dda,journalclub/notes/2026-02-09.md
+2026-02-08,Designing adaptive feedback systems for managing cognitive load in augmented reality,hci-human-factors;computer-vision,19c3dd425284ed7b,journalclub/notes/2026-02-08.md
+2026-02-07,Machine Learning-Based Prediction of Organic Solar Cell Performance Using Molecular Descriptors,renewables;materials-chemistry,19c38afbc979b832,journalclub/notes/2026-02-07.md
+2026-02-06,"Bridging privacy-preserving approaches: a formal comparison of k-automorphism, k-isomorphism, and k-symmetry",privacy;data-management,19c338c1b79983ec,journalclub/notes/2026-02-06.md
+2026-02-05,Facial Emotion Recognition Method Based on Convolutional Neural Network,computer-vision;deep-learning,19c2e6646c549d05,journalclub/notes/2026-02-05.md
+2026-02-04,Contractors' Selection Criteria and Construction Project Outcome in Rivers State,civil-infrastructure;governance-policy,19c293fae4ae8c2f,journalclub/notes/2026-02-04.md
+2026-02-03,Lost in translation: why digital twins thrive in research but falter in politics and public administration,governance-policy;physics-simulation,19c2418015381104,journalclub/notes/2026-02-03.md
+2026-02-02,Graph neural networks for hourly precipitation projections at the convection permitting scale with a novel hybrid imperfect framework,climate-weather;deep-learning,19c1ef24dc07134e,journalclub/notes/2026-02-02.md
+2026-02-01,Bayesian Hierarchical Poisson Models for Multiple Grouped Outcomes and Clustering with Applications to Observational Health Data,clinical-health;machine-learning,19c19c97d49108ff,journalclub/notes/2026-02-01.md
+2026-01-31,"Towards optimal adversarial texts: character, word, and sentence",adversarial-ml;nlp-llm,19c14a34d357a90d,journalclub/notes/2026-01-31.md
+2026-01-30,Extending Tor to achieve recipient anonymity,privacy;networking,19c0f80c221d0bb9,journalclub/notes/2026-01-30.md
+2026-01-29,Regulatory sandboxes for AI in the majority world: A learning-centric approach to legal adaptation,ai-governance;governance-policy,19c0a59714ff5f9b,journalclub/notes/2026-01-29.md
+2026-01-28,Adaptive Personalization of E-commerce Interfaces Based on User Behavior Data,information-retrieval;hci-human-factors,19c05324a1776834,journalclub/notes/2026-01-28.md
+2026-01-27,Precise Positioning Method of Unmanned Aerial Vehicle in Enclosed Environments by Integrating Multi-Sensor Information: Application of a Kalman Filter and Particle Filter Fusion Model Based on Dynamic Environment Adaptation,uav-drones;robotics,19c000b6e657a9e8,journalclub/notes/2026-01-27.md
+2026-01-26,A Multiresponse Image Fusion for High Dynamic Range CMOS Image Sensor Combining Dual Conversion Gain and Logarithmic Response,computing-hardware;computer-vision,19bfae53ea2c96b7,journalclub/notes/2026-01-26.md
+2026-01-25,Assessment of Data Retainability of 2T DRAM for Processing-In-Memory Application,computing-hardware;deep-learning,19bf5bbb16a1882b,journalclub/notes/2026-01-25.md
+2026-01-24,Federated Learning for Soil Moisture Prediction: Benchmarking Lightweight CNNs and Robustness in Distributed Agricultural IoT Networks,federated-learning;agriculture,19bf095b04ec7df1,journalclub/notes/2026-01-24.md
+2026-01-23,Projection-based model-order reduction via graph autoencoders suited for unstructured meshes,physics-simulation;deep-learning,19beb729c0481549,journalclub/notes/2026-01-23.md
+2026-01-22,ChatMPC: a language-driven model predictive control framework for adaptive and personalized autonomous driving,autonomous-driving;llm-agents,19be64c4a99b7bc6,journalclub/notes/2026-01-22.md
+2026-01-21,RydbergGPT,quantum;generative-models,19be125f07943eef,journalclub/notes/2026-01-21.md
+2026-01-20,"Beyond Falls: A Hybrid CNN-LSTM-Attention Framework for Pre-, Transition-, and Post-Fall Detection with Wearable Inertial Sensors",clinical-health;time-series,19bdc04074cad121,journalclub/notes/2026-01-20.md
+2026-01-19,Optimized feature subset selection via simulated annealing,machine-learning;finance-economics,19bd6d82eca79c39,journalclub/notes/2026-01-19.md
+2026-01-18,Interpretable and efficient data-driven discovery and control of distributed systems,physics-simulation;machine-learning,19bd1af8ec6aaa2a,journalclub/notes/2026-01-18.md
+2026-01-17,Determining Optimal Surveillance Camera Installation Locations for Crime Prevention,surveillance-video;transportation-traffic,19bcc90fac72d2ad,journalclub/notes/2026-01-17.md
+2026-01-16,Distributed integrated design for optimity and safety of hypersonic flight vehicle swarm,uav-drones;physics-simulation,19bc76604b1bfdf3,journalclub/notes/2026-01-16.md
+2026-01-15,Motion Capture Using GCN and Multi-Scale Features in Virtual Human Animation,computer-vision;generative-models,19bc24045a7511d0,journalclub/notes/2026-01-15.md
+2026-01-14,Impact of Co-Occurrences of Code Smells and Design Patterns on Internal Code Quality Attributes,software-engineering;data-management,19bbd1d44806424b,journalclub/notes/2026-01-14.md
+2026-01-13,Intrusion detection using TCP/IP single packet header binary image for IoT networks,cybersecurity;wireless-iot,19bb7f2bdc2c5c7a,journalclub/notes/2026-01-13.md
+2026-01-12,Bayesian three-point water models,physics-simulation;materials-chemistry,19bb2ccdd6f9da83,journalclub/notes/2026-01-12.md
+2026-01-11,Adversarial disentanglement by backpropagation with physics-informed variational autoencoder,generative-models;physics-simulation,19bada2fb890f0b3,journalclub/notes/2026-01-11.md
+2026-01-10,Ensemble Approach for Hypertension Risk Prediction Using Clinical and Demographic Features,clinical-health;machine-learning,19ba87fa352ba5e2,journalclub/notes/2026-01-10.md
