@@ -70,6 +70,8 @@ def main() -> int:
     print(f"уникальных id     : {len(set(ids))}")
     print(f"пропущенных дней  : {len(missing)}")
     print(f"уникальных topics : {len(sorted({t for r in rows for t in r['topic'].split(';')}))}")
+    if args.check_notes:
+        print(f"файлов заметок    : {len(rows) - len(absent)} из {len(rows)}")
     print()
     if problems:
         print("ПРОВЕРКА НЕ ПРОЙДЕНА:")
