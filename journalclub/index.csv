@@ -84,7 +84,7 @@ date,title,topic,gmail_message_id,note_path
 2026-06-01,Leveraging scale separation and stochastic closure for data-driven prediction of chaotic dynamics,physics-simulation;time-series,19e83626f12b521f,journalclub/notes/2026-06-01.md
 2026-05-31,Comparison of Three Optimization Algorithms for Designing a Robust Power System With an Advanced Heffron-Phillips Model,energy-power-systems;machine-learning,19e7e39e73b0fb39,journalclub/notes/2026-05-31.md
 2026-05-30,A Temporally Disentangled Contrastive Diffusion Model for Spatiotemporal Imputation,generative-models;time-series,19e7914186c3bc71,journalclub/notes/2026-05-30.md
-2026-05-29,TricP: A Novel Approach for Human Activity Recognition Using Tricky Predator Optimization Based on Inception and LSTM,time-series;deep-learning,19e73ef446d14964,journalclub/notes/2026-05-29.md
+2026-05-29,TricP: A Novel Approach for Human Activity Recognition Using Tricky Predator Optimization Based on Inception and LSTM,surveillance-video;deep-learning,19e73ef446d14964,journalclub/notes/2026-05-29.md
 2026-05-28,AI-driven dynamic electronic road pricing to reduce air pollution and traffic congestion,transportation-traffic;governance-policy,19e6ec94567a6887,journalclub/notes/2026-05-28.md
 2026-05-27,A Fuzzy-IoT Irrigation Framework with LoRa-Based Connectivity for Climate Resilient Agriculture in Semi-Arid Regions,agriculture;wireless-iot,19e69a35cadaaefb,journalclub/notes/2026-05-27.md
 2026-05-26,Multi-Scale Spatio-Temporal Transformer Network for Intelligent Healthcare and Transportation Systems: A Generative AI Approach,transportation-traffic;clinical-health,19e647d210c49378,journalclub/notes/2026-05-26.md
@@ -94,7 +94,7 @@ date,title,topic,gmail_message_id,note_path
 2026-05-22,Reading between the green lines: A framework for scalable greenwashing detection,nlp-llm;finance-economics,19e4fe465d87d09f,journalclub/notes/2026-05-22.md
 2026-05-21,TopoMAS: Large Language Model Driven Topological Materials Multi-Agent System,llm-agents;materials-chemistry,19e4abf95e0e9d28,journalclub/notes/2026-05-21.md
 2026-05-20,Designing High-Entropy Alloys With Low Stacking Fault Energy Through Interpretable Machine Learning,materials-chemistry;machine-learning,19e4597596ec1a17,journalclub/notes/2026-05-20.md
-2026-05-19,On the Effect of the Time Step in Discrete-Time Framework Analysis,physics-simulation;energy-power-systems,19e40716dc1018d6,journalclub/notes/2026-05-19.md
+2026-05-19,On the Effect of the Time Step in Discrete-Time Framework Analysis,networking;time-series,19e40716dc1018d6,journalclub/notes/2026-05-19.md
 2026-05-18,Disambiguating Software Property Descriptions: A Solution Proposal and Evaluation,software-engineering;data-management,19e3b4b89653bd6d,journalclub/notes/2026-05-18.md
 2026-05-17,Fast-Locking Frequency-Hopping PLL Using Dual-Edge Low-Duty-Cycle PFD With Cycle Slip Suppression,computing-hardware;wireless-iot,19e3622c7016714f,journalclub/notes/2026-05-17.md
 2026-05-16,Vision-Based Measurement of Breathing Deformation in Wind Turbine Blade Fatigue Test,renewables;computer-vision,19e30fd4dffd280f,journalclub/notes/2026-05-16.md
