@@ -1,0 +1,11 @@
+# Учётные данные подписки JournalClub — в репозиторий не попадают никогда
+*token*.tsv
+*tokens*.txt
+.env
+.env.*
+!.env.example
+
+# Выгрузки выпусков и статей: объёмные и персонализированные
+data/jc/
+journalclub/pages/
+*.pdf
