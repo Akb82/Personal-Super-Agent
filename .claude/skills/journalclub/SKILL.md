@@ -69,10 +69,14 @@ mcp__Gmail__get_message с messageFormat: "FULL_CONTENT"
 на journalclub.io и требуют подписки.
 
 ```bash
-export JC_COOKIE='...'   # cookie сессии из браузера
 python3 journalclub/tools/fetch_episodes.py --out data/jc --limit 3   # проба
 python3 journalclub/tools/fetch_episodes.py --out data/jc             # все
 ```
+
+Учётные данные скрипт берёт либо из переменной `JC_COOKIE`, либо из файла
+`.env` в корне репозитория (строка `JC_COOKIE=...`). Второй способ нужен для
+десктопного приложения: оно не наследует окружение из шелла, поэтому
+`export` до него не долетает. `.env` закрыт `.gitignore`.
 
 Скрипт берёт слаги из `notes/*.md`, качает страницы эпизодов и проходит по
 редиректу `journalclub.io/track/…` до конечного адреса статьи у издателя.

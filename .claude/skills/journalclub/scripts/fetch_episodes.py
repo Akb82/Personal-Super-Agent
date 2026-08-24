@@ -24,7 +24,11 @@
 
 Запуск
 ------
+  # в терминале
   export JC_COOKIE='...'
+
+  # в десктопном приложении: положить в .env в корне репозитория
+  #   JC_COOKIE=...
   python3 journalclub/tools/fetch_episodes.py --out data/jc
 
   # только часть, для проверки
@@ -44,6 +48,31 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.normpath(os.path.join(HERE, "..", ".."))
+
+
+def load_dotenv():
+    """Подхватить .env из корня репозитория.
+
+    Десктопное приложение Claude Code не наследует переменные окружения из
+    шелла, поэтому export перед запуском до него не долетает. Файл .env
+    закрыт .gitignore, так что учётные данные в репозиторий не попадут.
+    Уже заданные переменные окружения имеют приоритет.
+    """
+    path = os.path.join(REPO, ".env")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, _, val = line.partition("=")
+            key = key.strip()
+            val = val.strip().strip('"').strip("'")
+            if key and key not in os.environ:
+                os.environ[key] = val
+
 NOTES = os.path.normpath(os.path.join(HERE, "..", "notes"))
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 
@@ -133,11 +162,14 @@ def main():
                     help="TSV slug<TAB>token; по умолчанию из JC_TOKENS")
     args = ap.parse_args()
 
+    load_dotenv()
     cookie = os.environ.get("JC_COOKIE", "")
     tokens = load_tokens(args.tokens)
     if not cookie and not tokens:
-        sys.exit("нужен JC_COOKIE или --tokens: без учётных данных подписки "
-                 "страница выпуска отдаёт только тизер")
+        sys.exit("нужны учётные данные подписки — без них страница выпуска\n"
+                 "отдаёт только тизер. Любой из двух способов:\n"
+                 f"  1) файл {os.path.join(REPO, '.env')} со строкой JC_COOKIE=...\n"
+                 "  2) переменная окружения: export JC_COOKIE='...'")
 
     pages = os.path.join(args.out, "pages")
     os.makedirs(pages, exist_ok=True)
